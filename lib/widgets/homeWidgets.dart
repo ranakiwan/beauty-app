@@ -2,7 +2,6 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import '../screens/service.dart';
 
-/// Drawer
 Widget buildAppDrawer(BuildContext context, String name, String mail, File? imageFile) {
   return Drawer(
     backgroundColor: Colors.white,
@@ -65,7 +64,6 @@ Widget buildAppDrawer(BuildContext context, String name, String mail, File? imag
   );
 }
 
-/// Home Body
 Widget buildHomeBody({
   required BuildContext context,
   required GlobalKey<ScaffoldState> scaffoldKey,
@@ -92,7 +90,6 @@ Widget buildHomeBody({
   );
 }
 
-/// Header
 Widget _buildHeader(GlobalKey<ScaffoldState> scaffoldKey) {
   return Container(
     padding: const EdgeInsets.symmetric(vertical: 8.0),
@@ -133,7 +130,6 @@ Widget _buildHeader(GlobalKey<ScaffoldState> scaffoldKey) {
   );
 }
 
-/// Advertisement Banner
 Widget _buildAdBanner() {
   return Stack(
     children: [
@@ -160,7 +156,6 @@ Widget _buildAdBanner() {
   );
 }
 
-/// Product Header
 Widget _buildProductHeader(bool isGridView, Function(bool) onToggleView) {
   return Row(
     mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -192,7 +187,6 @@ Widget _buildProductHeader(bool isGridView, Function(bool) onToggleView) {
   );
 }
 
-/// GridView
 Widget _buildGridView(BuildContext context, List<dynamic> internetData) {
   return GridView.count(
     crossAxisCount: 2,
@@ -249,7 +243,6 @@ Widget _buildGridView(BuildContext context, List<dynamic> internetData) {
   );
 }
 
-/// ListView
 Widget _buildListView(BuildContext context, List<dynamic> internetData) {
   return ListView(
     children: internetData.asMap().entries.map((entry) {

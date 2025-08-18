@@ -19,10 +19,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
   @override
   void initState() {
     super.initState();
-    _loadProfileData(); // keep original method name in this file
+    _loadProfileData(); 
   }
 
-  // keeps the original name but delegates to functions file
+  
   Future<void> _loadProfileData() async {
     await pf.loadProfileData(
       onName: (newName) => setState(() => name = newName),
@@ -30,7 +30,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     );
   }
 
-  // keeps the original name but delegates to functions file
+  
   Future<void> loadName() async {
     await pf.loadName(
       onName: (newName) => setState(() => name = newName),
