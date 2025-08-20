@@ -1,4 +1,4 @@
-name: demo_app
+name: beauty_products
 description: "A new Flutter project."
 publish_to: 'none'
 
@@ -36,7 +36,7 @@ flutter:
 
 flutter_native_splash:
   color: "#ffffff"
-  background_image: assets/images/splash.png
+  background_image: assets/images/aou_logo.png
   android: true
   ios: true
   android_12:

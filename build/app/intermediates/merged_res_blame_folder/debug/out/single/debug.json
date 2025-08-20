@@ -1,5 +1,9 @@
 [
     {
+        "merged": "com.example.demo_app-merged_res-43:/xml_provider_paths.xml.flat",
+        "source": "com.example.demo_app-main-38:/xml/provider_paths.xml"
+    },
+    {
         "merged": "com.example.demo_app-merged_res-43:/mipmap-xxxhdpi_ic_launcher.png.flat",
         "source": "com.example.demo_app-main-38:/mipmap-xxxhdpi/ic_launcher.png"
     },

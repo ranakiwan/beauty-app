@@ -1173,10 +1173,10 @@
                     "from": {
                         "startLines": "3,18",
                         "startColumns": "4,4",
-                        "startOffsets": "173,1095",
+                        "startOffsets": "173,1089",
                         "endLines": "11,20",
                         "endColumns": "12,12",
-                        "endOffsets": "748,1259"
+                        "endOffsets": "747,1253"
                     },
                     "to": {
                         "startLines": "1562,1570",
@@ -1382,10 +1382,10 @@
                     "from": {
                         "startLines": "3,18",
                         "startColumns": "4,4",
-                        "startOffsets": "172,1094",
+                        "startOffsets": "172,1088",
                         "endLines": "11,20",
                         "endColumns": "12,12",
-                        "endOffsets": "747,1258"
+                        "endOffsets": "746,1252"
                     },
                     "to": {
                         "startLines": "2,10",

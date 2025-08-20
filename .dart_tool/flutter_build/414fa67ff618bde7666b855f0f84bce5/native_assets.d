@@ -1,0 +1,1 @@
+ C:\\Users\\Rana\\beauty-app-main\\.dart_tool\\flutter_build\\414fa67ff618bde7666b855f0f84bce5\\native_assets.yaml: 

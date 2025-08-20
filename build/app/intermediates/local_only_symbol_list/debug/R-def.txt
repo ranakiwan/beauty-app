@@ -7,3 +7,4 @@ mipmap ic_launcher
 mipmap launcher_icon
 style LaunchTheme
 style NormalTheme
+xml provider_paths

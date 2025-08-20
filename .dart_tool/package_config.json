@@ -578,13 +578,13 @@
       "languageVersion": "3.4"
     },
     {
-      "name": "demo_app",
+      "name": "beauty_products",
       "rootUri": "../",
       "packageUri": "lib/",
       "languageVersion": "3.6"
     }
   ],
-  "generated": "2025-08-13T09:01:21.264390Z",
+  "generated": "2025-08-20T07:55:09.272349Z",
   "generator": "pub",
   "generatorVersion": "3.6.0",
   "flutterRoot": "file:///C:/Users/Rana/dev/flutter",

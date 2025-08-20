@@ -1,0 +1,1 @@
+ C:\\Users\\pt6b1-jos\\Desktop\\beauty-app-main\\.dart_tool\\flutter_build\\86501bc58dca7cab687151034821d4c9\\native_assets.yaml: 
